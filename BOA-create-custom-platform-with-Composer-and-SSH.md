@@ -33,7 +33,8 @@ composer.json
 o1.ftp@aldgate:~/static/platforms/924-270821$
 ```
 
-Example of a composer.json with paths adjusted for BOA = https://github.com/Juc1/BOA-drupal922-250721/blob/main/composer.json
+Example of a composer.json with paths adjusted for BOA = 
+https://github.com/Juc1/BOA-drupal922-250721/blob/main/composer.json
 
 **Run the composer file:**
 
