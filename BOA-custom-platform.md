@@ -1,6 +1,6 @@
 ```
 Using username "root".
-Authenticating with public key "rsa-key-08122015"
+Authenticating with public key "rsa-key-080120"
 Linux aldgate.rasp-berry.co.uk 4.9.0-16-amd64 #1 SMP Debian 4.9.272-2 (2021-07-19) x86_64
 
 Barracuda System managed by Skynet Agent v.BOA-4.1.4-dev welcomes you aboard
@@ -32,6 +32,9 @@ o1.ftp@aldgate:~/static/platforms/924-270821$ li
 composer.json
 o1.ftp@aldgate:~/static/platforms/924-270821$
 ```
+
+Example of a composer.json with paths adjusted for BOA = https://github.com/Juc1/BOA-drupal922-250721/blob/main/composer.json
+
 **Run the composer file:**
 
 `o1.ftp@aldgate:~/static/platforms/924-270821$ composer install`
