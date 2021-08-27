@@ -33,14 +33,15 @@ composer.json
 o1.ftp@aldgate:~/static/platforms/924-270821$
 ```
 
-Example of a composer.json with paths adjusted for BOA = 
+Example of a composer.json with paths adjusted for BOA =
+
 https://github.com/Juc1/BOA-drupal922-250721/blob/main/composer.json
 
 **Run the composer file:**
 
 `o1.ftp@aldgate:~/static/platforms/924-270821$ composer install`
 
-**After the install, the directory should look like this:**
+**After a successful install, the platform directory should look like this:**
 
 ```
 o1.ftp@aldgate:~/static/platforms/924-270821$ ls -a
