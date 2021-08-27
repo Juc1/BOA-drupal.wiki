@@ -48,7 +48,12 @@ o1.ftp@aldgate:~/static/platforms/924-270821$ ls -a
 o1.ftp@aldgate:~/static/platforms/924-270821$`
 ```
 
-In Aegir, hit "add platform" = https://o1.server.example.com/node/add/platform
+In Aegir, hit Platforms / Add platform.
 
-In "Platform Name" give the name of the new platform - "Path" below should match the path of your new platform directory:
+Give a name and the path to your new platform directory and hit "Save":
 
+![aegir](https://i.imgur.com/POeh82q.jpg)
+
+Green indicates that the Add Platform task has run successfully and is ready to "add site"
+
+![aegir](https://i.imgur.com/Jhop5UA.jpg)
