@@ -18,7 +18,7 @@ For the user o1 custom platforms can be in /data/disk/o1/static/platforms
 
 ![platforms](https://i.imgur.com/mwvucFu.jpg)
 
-**Create a new directory with a unique descriptive name for your platform:**
+**In /data/disk/o1/static/platforms create a new directory with a unique descriptive name for your platform:**
 
 `o1.ftp@aldgate:~/static/platforms$ mkdir 924-270821`
 
