@@ -29,7 +29,7 @@ composer.json
 o1.ftp@aldgate:~/static/platforms/924-270821$
 ```
 
-**Example of a composer.json with installer paths adjusted for BOA:**
+**Example of a composer.json for Drupal 9.2 with installer paths adjusted for BOA:**
 ```
 {
     "name": "drupal/recommended-project",
