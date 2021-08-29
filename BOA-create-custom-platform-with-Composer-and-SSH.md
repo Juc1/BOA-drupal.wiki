@@ -22,7 +22,7 @@ o1.ftp@aldgate:~/static$ ls
 EMPTY.txt  control  o1.id_rsa.pub  platforms  trash
 o1.ftp@aldgate:~/static$ cd platforms
 ```
-**Create a new directory for your platform:**
+**Create a new directory with a unique descriptive name for your platform:**
 
 `o1.ftp@aldgate:~/static/platforms$ mkdir 924-270821`
 
