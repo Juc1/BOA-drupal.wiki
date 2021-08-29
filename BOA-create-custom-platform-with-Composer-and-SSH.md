@@ -8,6 +8,8 @@ Linux aldgate.rasp-berry.co.uk 4.9.0-16-amd64 #1 SMP Debian 4.9.272-2 (2021-07-1
 Barracuda System managed by Skynet Agent v.BOA-4.1.4-dev welcomes you aboard
 
 You have new mail.
+$ date
+$ Fri Aug 27 22:36:37 UTC 2021
 ```
 
 **Switch user to o1:**
