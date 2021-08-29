@@ -61,11 +61,9 @@ o1.ftp@aldgate:~/static/platforms/924-270821$
         "drupal/core-composer-scaffold": "^9.2",
         "drupal/core-project-message": "^9.2",
         "drupal/core-recommended": "^9.2",
-        "drupal/admin_toolbar": "^3.0.1",  
-        "drupal/antibot": "^1.4",       
-        "drupal/audiofield": "^1.10",
-        "drupal/avatars": "^1.1",        
-        "drupal/backup_migrate": "^5.0.1"
+        "drupal/antibot": "^1.4", 
+        "drupal/backup_migrate": "^5.0.1",
+        "drupal/ctools": "^3.7"
     },
     "require-dev": {
         "drupal/core-dev": "^9.2"
