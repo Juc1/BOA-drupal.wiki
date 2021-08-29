@@ -1,3 +1,5 @@
+**Log in to SSH:**
+
 ```
 Using username "root".
 Authenticating with public key "rsa-key-080120"
