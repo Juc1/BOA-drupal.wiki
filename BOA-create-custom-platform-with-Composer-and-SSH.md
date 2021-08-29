@@ -16,14 +16,8 @@ You have new mail.
 
 For the user o1 custom platforms can be in /data/disk/o1/static/platforms
 
-```
-o1.ftp@aldgate:~$ ls
-backups  clients  platforms  static  users
-o1.ftp@aldgate:~$ cd static
-o1.ftp@aldgate:~/static$ ls
-EMPTY.txt  control  o1.id_rsa.pub  platforms  trash
-o1.ftp@aldgate:~/static$ cd platforms
-```
+![platforms](https://i.imgur.com/mwvucFu.jpg)
+
 **Create a new directory with a unique descriptive name for your platform:**
 
 `o1.ftp@aldgate:~/static/platforms$ mkdir 924-270821`
