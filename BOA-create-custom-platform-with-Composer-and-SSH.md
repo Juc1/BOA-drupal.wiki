@@ -130,15 +130,7 @@ Composer working:
 
 **After a successful install, the platform directory should look like this:**
 
-```
-o1.ftp@aldgate:~/static/platforms/924-270821$ ls -a
-.              .eslintrc.json  README.md      example.gitignore  sites
-..             .gitattributes  autoload.php   index.php          themes
-.csslintrc     .ht.router.php  composer.json  modules            update.php
-.editorconfig  .htaccess       composer.lock  profiles           vendor
-.eslintignore  INSTALL.txt     core           robots.txt         web.config
-o1.ftp@aldgate:~/static/platforms/924-270821$`
-```
+![platform](https://i.imgur.com/TZLx8Gn.jpg)
 
 In Aegir, hit Platforms / Add platform.
 
