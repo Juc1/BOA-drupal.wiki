@@ -128,7 +128,7 @@ Composer working:
 
 **After a successful install, the platform directory should look like this:**
 
-![platform](https://i.imgur.com/TZLx8Gn.jpg)
+![platform](https://i.imgur.com/ruut77z.jpg)
 
 In Aegir, hit Platforms / Add platform.
 
